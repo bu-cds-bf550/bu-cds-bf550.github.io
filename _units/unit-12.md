@@ -1,5 +1,5 @@
 ---
-title: "Unit 12 — Clustering: mixture models → k-means; validating *k*"
+title: "Unit 12 — Clustering: hierarchical clustering → k-means; validating clusters"
 ---
 
 **Act III** · composition operation: **mix, hidden**
