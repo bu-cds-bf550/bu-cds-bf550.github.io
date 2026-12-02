@@ -71,3 +71,8 @@
   unit: unit-11
   date: "Fri Nov 20 · Mon Nov 23 · Mon Nov 30"
   title: "Principal component analysis"
+- id: unit-12
+  path: "unit-12.ipynb"
+  unit: unit-12
+  date: "Wed Dec 2 · Fri Dec 4 · Mon Dec 7"
+  title: "Hierarchical clustering and k-means with scipy and scikit-learn"
